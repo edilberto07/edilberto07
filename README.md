@@ -12,7 +12,7 @@
 
 ### 🎓 My thesis
 
-**🤳 sAIyaw**: a mobile app that uses AI to check hand movements and steps in Filipino folk dances. I was the main developer, and my two teammates wrote the documentation.
+**🤳 sAIyaw**: a mobile app that uses AI to check hand movements and steps in Filipino folk dances. I was the main developer.
 Built with Flutter, Laravel and Python.
 
 ### 🤝 Projects I contributed to
