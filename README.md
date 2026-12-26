@@ -2,13 +2,45 @@
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&size=22&pause=1000&color=00FFFF&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Kent+Edilbert+T.+Tasic;Full-Stack+%26+Mobile+Developer;Building+Web%2C+Mobile+%26+AI+Apps)
 
-**Full-Stack & Mobile Developer · Bohol Island, PH · BISU Graduate**
+**Full-Stack & Mobile Developer · Bohol, Philippines · BISU Graduate**
 
-🟢 Open to opportunities · ⚡ Building cool stuff daily
+🌐 [Portfolio](https://kent-portfolio-liart.vercel.app/) · 🎮 [Edokuro, my game projects](https://github.com/edokuro) · 💼 [LinkedIn](https://www.linkedin.com/in/kent-edilbert-tasic-a19a52458/) · 👤 [Facebook](https://www.facebook.com/kent.tasic.5/) · 📧 kentedilbert.tasic1@gmail.com
+
+</div>
 
 ---
 
-### ⚡ Tech Stack
+### 🎓 My thesis
+
+**🤳 sAIyaw**: a mobile app that uses AI to check hand movements and steps in Filipino folk dances. I was the main developer, and my two teammates wrote the documentation.
+Built with Flutter, Laravel and Python.
+
+### 🤝 Projects I contributed to
+
+These belong to their owners, so the code is private. I'm sharing only what I helped build.
+
+| Project | What it does | Built with | Whose project |
+| --- | --- | --- | --- |
+| ✈️ **TOMaNS** | Travel order management and notification system | JavaScript | University project, owned by BISU |
+| 📋 **7S Survey System** | Survey platform with a mobile app | Expo · Laravel | My classmates' project, owned by BISU |
+| 🖥️ **BISU Payroll System** | Payroll for the university | Next.js · Laravel | Team project |
+| 📊 **BARMMHRS** | Mobile survey system | Expo · React Native | Team project |
+| 🛒 **Motor Parts E-Commerce** | Online shop for motor parts | Next.js · Laravel | Team project |
+
+### 🎮 My own projects
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| 🔦 **[Edokuro](https://github.com/edokuro)** | My Roblox games: a co-op horror game and an anime RPG, both in development | Roblox · AI tools |
+| 🩺 **[STI Awareness Hub](https://github.com/edilberto07/STI-Awareness-Hub)** | Health information website | React · TypeScript |
+| 🗡️ **RPG Game** | 2D pixel art adventure | Godot |
+| 🤖 **Insect Bot** | Small walking robot | Arduino · C++ |
+
+---
+
+<div align="center">
+
+### ⚡ Tech stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -26,39 +58,52 @@
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
----
+### 📊 My activity
 
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=edilberto07&theme=tokyonight)
-
-![Repos Per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=edilberto07&theme=tokyonight)  ![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=edilberto07&theme=tokyonight)
+![Contributions](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=edilberto07&theme=tokyonight)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=edilberto07&theme=tokyonight&ring=00ffff&fire=a855f7&currStreakLabel=00ffff&border=21262d)
 
----
+### 🕹️ My real contributions, as arcade games
 
-### 🐍 Snake eats my contributions
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/edilberto07/edilberto07/output/pacman-contribution-graph-dark.svg">
+  <img alt="Pac-Man eating my contributions" src="https://raw.githubusercontent.com/edilberto07/edilberto07/output/pacman-contribution-graph.svg">
+</picture>
 
-![snake](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)
+**Pick another game** 👇
 
----
+<details>
+<summary>🚀 Galaga</summary>
+<br>
 
-### 📌 Featured Projects
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/edilberto07/edilberto07/output/galaga-contribution-graph-dark.svg">
+  <img alt="Galaga played on my contributions" src="https://raw.githubusercontent.com/edilberto07/edilberto07/output/galaga-contribution-graph.svg">
+</picture>
 
-| Project | Stack | Type |
-|---|---|---|
-| 🖥️ BISU Payroll System | Next.js · Laravel | Web App |
-| 🤳 Folk Dance AI App | Flutter · AI/ML | Mobile App |
-| 🛒 Motor Parts E-Commerce | Next.js · Laravel | Web App |
-| 📊 BARMMHRS Survey System | Expo · React Native | Mobile App |
-| 🎮 RPG Game | Godot | Game |
-| 🤖 Arduino Insect Bot | Arduino · C++ | Hardware |
+</details>
 
----
+<details>
+<summary>🟪 Tetris</summary>
+<br>
 
-🌐 [Portfolio](https://kent-portfolio-liart.vercel.app/) · 
-💼 [LinkedIn](https://linkedin.com/in/yourprofile) · 
-📧 kentedilbert.tasic1@gmail.com
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/edilberto07/edilberto07/output/tetris-contribution-graph-dark.svg">
+  <img alt="Tetris played on my contributions" src="https://raw.githubusercontent.com/edilberto07/edilberto07/output/tetris-contribution-graph.svg">
+</picture>
+
+</details>
+
+<details>
+<summary>🧱 Breakout</summary>
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/edilberto07/edilberto07/output/breakout-contribution-graph-dark.svg">
+  <img alt="Breakout played on my contributions" src="https://raw.githubusercontent.com/edilberto07/edilberto07/output/breakout-contribution-graph.svg">
+</picture>
+
+</details>
 
 </div>

@@ -1,0 +1,51 @@
+# Redraws the contribution games on my profile every day, from my real contributions.
+name: Contribution games
+
+on:
+  schedule:
+    - cron: "17 16 * * *" # just after midnight in the Philippines
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read # the drawing tool is not mine, so it may only read
+    steps:
+      - name: Draw the games
+        uses: abozanona/pacman-contribution-graph@bc7765a57df09cd9ad4fafa082319d91fbc6bd68
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: "pacman,galaga,tetris,breakout"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: games
+          path: dist/*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: draw
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: games
+          path: games
+      - name: Put the pictures on the output branch
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd games
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Update contribution games"
+          git push -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
